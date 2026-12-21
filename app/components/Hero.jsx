@@ -141,28 +141,23 @@ export default function Hero() {
 
         <motion.div className={styles.stats} variants={itemVariants}>
           <div className={styles.statItem}>
-            <span className={styles.statNumber}>3+</span>
+            <span className={styles.statNumber}>1+</span>
             <span className={styles.statLabel}>Years Experience</span>
           </div>
           <div className={styles.statDivider} />
           <div className={styles.statItem}>
-            <span className={styles.statNumber}>50+</span>
+            <span className={styles.statNumber}>20+</span>
             <span className={styles.statLabel}>Projects Done</span>
           </div>
           <div className={styles.statDivider} />
           <div className={styles.statItem}>
-            <span className={styles.statNumber}>30+</span>
+            <span className={styles.statNumber}>20+</span>
             <span className={styles.statLabel}>Happy Clients</span>
           </div>
         </motion.div>
       </motion.div>
 
-      <div className={styles.scrollIndicator}>
-        <div className={styles.scrollMouse}>
-          <div className={styles.scrollDot}></div>
-        </div>
-        <span className={styles.scrollText}>Scroll</span>
-      </div>
+      
     </section>
   );
 }

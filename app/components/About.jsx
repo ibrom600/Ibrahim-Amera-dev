@@ -67,7 +67,7 @@ export default function About() {
             <p className={styles.text}>
               I am a Front-End Developer based in Paris, specialized in
               creating exceptional web experiences. My journey started
-              3 years ago, and since then, I've had the chance to work on a
+              1 years ago, and since then, I've had the chance to work on a
               variety of projects ranging from landing pages to complex
               web applications.
             </p>
@@ -83,16 +83,16 @@ export default function About() {
               </div>
               <div className={styles.infoItem}>
                 <span className={styles.infoLabel}>Email</span>
-                <span className={styles.infoValue}>ibrahim@example.com</span>
+                <span className={styles.infoValue}>ibrom600@gmail.com</span>
               </div>
               <div className={styles.infoItem}>
                 <span className={styles.infoLabel}>Location</span>
-                <span className={styles.infoValue}>Paris, France</span>
+                <span className={styles.infoValue}>Syria, Damascus</span>
               </div>
               <div className={styles.infoItem}>
                 <span className={styles.infoLabel}>Availability</span>
                 <span className={`${styles.infoValue} ${styles.available}`}>
-                  Freelance / Full-Time
+                  Freelance / Full-Time / Remote
                 </span>
               </div>
             </div>

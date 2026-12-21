@@ -52,10 +52,13 @@ export default function Navbar() {
     <>
       <nav className={`${styles.nav} ${scrolled ? styles.scrolled : ""}`}>
         <div className={styles.container}>
-          <a href="#hero" className={styles.logo} onClick={() => handleNavClick("#hero")}>
-            <span className={styles.logoBracket}>{'<'}</span>
+          <a
+            href="#hero"
+            className={styles.logo}
+            onClick={() => handleNavClick("#hero")}>
+            <span className={styles.logoBracket}>{"<"}</span>
             <span className={styles.logoName}>Ibrahim</span>
-            <span className={styles.logoBracket}>{' />'}</span>
+            <span className={styles.logoBracket}>{" />"}</span>
           </a>
 
           <div className={styles.desktopLinks}>
@@ -69,8 +72,7 @@ export default function Navbar() {
                 onClick={(e) => {
                   e.preventDefault();
                   handleNavClick(link.href);
-                }}
-              >
+                }}>
                 {link.name}
                 {activeLink === link.href && (
                   <motion.div
@@ -87,8 +89,7 @@ export default function Navbar() {
           <button
             className={`${styles.menuBtn} ${menuOpen ? styles.menuBtnOpen : ""}`}
             onClick={() => setMenuOpen(!menuOpen)}
-            aria-label="Menu"
-          >
+            aria-label="Menu">
             <span></span>
             <span></span>
             <span></span>
@@ -103,8 +104,7 @@ export default function Navbar() {
             initial={{ opacity: 0, x: "100%" }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: "100%" }}
-            transition={{ type: "spring", stiffness: 300, damping: 30 }}
-          >
+            transition={{ type: "spring", stiffness: 300, damping: 30 }}>
             <div className={styles.mobileLinks}>
               {navLinks.map((link, i) => (
                 <motion.a
@@ -119,8 +119,7 @@ export default function Navbar() {
                   }}
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: i * 0.1 }}
-                >
+                  transition={{ delay: i * 0.1 }}>
                   <span className={styles.mobileLinkNum}>0{i + 1}</span>
                   {link.name}
                 </motion.a>
