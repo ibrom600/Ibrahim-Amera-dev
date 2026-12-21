@@ -151,7 +151,7 @@
 .formInput:focus,
 .formTextarea:focus {
   border-color: var(--primary);
-  box-shadow: 0 0 0 4px rgba(108, 99, 255, 0.1);
+  box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.15);
 }
 
 .formInput::placeholder,

@@ -79,6 +79,7 @@ export default function Hero() {
 
   return (
     <section id="hero" className={styles.hero}>
+      <div className={styles.gridBg} />
       <div className={styles.particles}>
         {particles.map((particle) => (
           <div

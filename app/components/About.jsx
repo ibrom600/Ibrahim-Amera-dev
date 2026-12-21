@@ -51,7 +51,7 @@ export default function About() {
             Who <span className="gradient-text">am I</span> ?
           </h2>
           <p className="section-subtitle">
-            A passionate Front-End Developer with 3+ years of experience in
+            A passionate Front-End Developer with 1+ years of experience in
             creating modern and responsive web applications.
           </p>
         </motion.div>

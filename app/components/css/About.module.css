@@ -60,7 +60,7 @@
 }
 
 .available {
-  color: #22c55e;
+  color: var(--accent);
 }
 
 .highlightsSection {
